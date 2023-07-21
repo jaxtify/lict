@@ -1,0 +1,26 @@
+[tool.poetry]
+name = "lict"
+version = "0.3.0-dev"
+description = "Hybrid List-Dictionary"
+authors = ["Chi-kwan Chan <chanc@arizona.edu>"]
+readme = "README.md"
+packages = [{include="lict", from="mod"}]
+
+[tool.poetry.dependencies]
+python = "^3.8"
+
+[tool.poetry.group.doc]
+optional = true
+
+[tool.poetry.group.doc.dependencies]
+sphinx = "^4.4.0"
+
+[tool.poetry.group.test]
+optional = true
+
+[tool.poetry.group.test.dependencies]
+pytest = "^7.2.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
